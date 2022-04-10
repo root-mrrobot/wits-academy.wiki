@@ -15,3 +15,16 @@ As a user opens the application the user will be taken to the login page. If the
 # Physical View
 
 # Use Case Diagrams
+
+## Login Page
+
+![Login](https://user-images.githubusercontent.com/93796656/162641911-197c07f3-13b7-40e6-9db0-0b8150baec99.png)
+
+## Registration Page
+
+![Registration](https://user-images.githubusercontent.com/93796656/162641916-3c88cda0-b785-49c5-a19d-697d89e4a64f.png)
+
+## Homepage
+
+![HomePage](https://user-images.githubusercontent.com/93796656/162641924-61453666-72dd-4a6a-90dc-d5c54c20e7bb.png)
+
