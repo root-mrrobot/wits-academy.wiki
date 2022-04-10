@@ -23,17 +23,17 @@ Functional requirements define the basic system behaviour. Essentially, they are
 
 Teachers will have the ability to:
 
-Register a new account
-Login to their existing account if they provide authenticated login details
-Have a homepage with their relevant details and functionality
+* Register a new account
+* Login to their existing account if they provide authenticated login details
+* Have a homepage with their relevant details and functionality
 
 ### Student-User Requirements
 
 Students will have the ability to: 
 
-Register a new account
-Login to their existing account if they provide authenticated login details
-Have a homepage with their relevant details and functionality
+* Register a new account
+* Login to their existing account if they provide authenticated login details
+* Have a homepage with their relevant details and functionality
 
 ### System Requirements
 
