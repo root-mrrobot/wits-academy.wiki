@@ -239,3 +239,8 @@ Worked on java android studio back up plan
 **Ibrahim - 04/07/2022**
 
 Polished and commented code
+
+**anastakolia — 04/06/2022**
+
+Worked on linking user information for login/registration to homepage. Ran into multiple issues. Plan on collaborating with Ibrahim and Yusuf to solve issues.
+
