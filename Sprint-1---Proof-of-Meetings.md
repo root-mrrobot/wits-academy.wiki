@@ -1,0 +1,241 @@
+Daily Scrum Meetings were done via discord. All text below if from said platform. In person meeting were done multiple times and a record was kept as a matter of meeting minutes. Please find those attached. The duration of sprint 1 ran from 22/03/2022(our initial client meeting) up until 10/04/2022, thus our chats range within that range. Please note there were no online daily check-ins on the days we had in-person/virtual online meetings.
+
+mzaidally — 03/23/2022
+
+Installed flutter and did a sample project on vs code
+
+Zainab Manack — 03/23/2022
+
+Installed and set up Flutter (edited)
+
+Ibrahim — 03/23/2022
+
+Decided on an ide to use and tested out flutter
+
+Yusuf_ — 03/23/2022
+
+Installed,setup flutter
+
+Mikhail — 03/23/2022
+
+Installed flutter and set it up. Plan on doing a sample project.
+
+anastakolia — 03/23/2022
+
+Installed flutter. Created an account on Taiga. 
+
+Aashna — 03/23/2022
+
+Installed & set up Flutter
+
+Aaqib — 03/23/2022
+
+Created an account on Taiga. Worked on a sample project for Flutter
+
+Fatima — 03/23/2022
+
+Installed and set up flutter and reconciled meeting minutes
+
+Yusuf_ — 03/24/2022
+
+Made a taiga account,done a sample project on flutter
+
+Ibrahim — 03/24/2022
+
+Watched videos about flutter
+
+Zainab Manack — 03/24/2022
+
+Started a sample flutter project
+
+Aaqib — 03/24/2022
+
+Watched videos about Flutter and Taiga
+
+Mikhail — 03/24/2022
+
+Did a sample project from a website and tried to understand dart.
+
+Aashna — 03/24/2022
+
+Created Taiga account, created a SCRUM project on Taiga and added user stories to backlog.
+
+anastakolia — 03/24/2022
+
+Set up flutter with IDE. Plan on doing a sample project
+
+mzaidally — 03/24/2022
+
+In the process on syncing firebase with vscode, created a project called “register” on firebase
+
+Fatima — 03/24/2022
+
+Attempted syncing firebase with flutter and android studio.
+
+Yusuf_ — 03/27/2022
+
+Watched vidoes about databases , register and logins
+
+mzaidally — 03/27/2022
+
+Creating the database in firebase
+
+Yusuf_ — 03/28/2022
+
+Installed android studio and researched hive
+
+Zainab Manack — 03/28/2022
+
+Installed android studio and researched hive
+
+Aaqib — 03/28/2022
+
+Installed android studio and researched hive
+
+anastakolia — 03/28/2022
+
+Installed Android Studio Installed Flutter Created an account on Taiga
+
+Zainab Manack — 03/29/2022
+
+Installed Flutter
+
+Yusuf_ — 03/29/2022
+
+Read over SD notes
+
+anastakolia — 03/29/2022
+
+Did a sample Flutter project
+
+Aaqib — 03/29/2022
+
+Working on a Flutter-Firebase sample project
+
+Yusuf_ — 03/30/2022
+
+Done a sample project on android studio and tried integrating firebase
+
+Zainab Manack — 03/30/2022
+
+Did a sample android studio project and created a taiga account
+
+mzaidally — 03/30/2022
+
+Studied SD to help with Projecy
+
+Aaqib — 03/30/2022
+
+Done a sample project in Android Studio
+
+anastakolia — 03/31/2022
+
+Did a sample Java project in Android Studio
+
+mzaidally — 03/31/2022
+
+Stressful day working on the project at campus but made a lot of headway
+
+Yusuf_ — 03/31/2022
+
+Trying to get firebase to work with vs code
+
+Aaqib — 03/31/2022
+
+Working on connecting firebase to app
+
+anastakolia — 03/31/2022
+
+Did research on firebase
+
+Fatima — 04/05/2022
+
+Hey guys. Can everyone please send an update of what they’ve done over the weekend and the plans for today Thanks!
+
+Yusuf_ — 04/05/2022
+
+Leaned theory Begin login UI and wait for register page to be done to begin with code (edited)
+
+anastakolia — 04/05/2022
+
+Played around with some templates for the home page (edited)
+
+Zainab Manack — 04/05/2022
+
+Tried different flutter home page designs. Plan to start working on homepage UI (edited)
+
+Aaqib — 04/05/2022
+
+Looked at different templates for home page ui
+
+Fatima — 04/05/2022
+
+Set up Google drive and document for documentation. Attempted some code in flutter to understand how it works. Plans for the week ahead(for everyone including me) include finishing up the major components by Friday and updating documentation as we go. The weekend will be used for final touches such as testing and overall polish.
+
+mzaidally — 04/06/2022
+
+On the verge of finishing register login and homepage
+
+Zainab Manack — 04/06/2022
+
+Continued working on a homepage design. Plan to complete a basic homepage layout tomorrow including Account page button. (edited)
+
+Fatima — 04/06/2022
+
+Worked on requirements documentation as well as meeting minutes and fixing a error with android studio and flutter import. Encountered no errors however it did take a while. Plan to work on the register page page design tomorrow.
+
+Aashna — 04/06/2022
+
+Resolved all flutter and firebase version issues. Plan to work on register page's backend tomorrow.
+
+Aaqib — 04/06/2022
+
+Ran into some problems and working on fixing errors. Planning to do basic functionality of the home page.
+
+Ibrahim - 04/06/2022
+
+Worked on login page. Encountered some import errors
+
+mzaidally — 04/06/2022
+
+Gave up on flutter working on android Java
+
+Yusuf_ — 04/06/2022
+
+Created sample login page and trying to fix firebase authentication errors
+
+anastakolia — 04/06/2022
+
+Ran into some issues setting up Firebase. Continued working on the homepage design. Waiting on register and login pages to be completed.
+
+Yusuf_ — 04/07/2022
+
+Finished login page with flutter dependency errors were a pain
+
+Mikhail — 04/07/2022
+
+Creating a Java project for the app due to issue encountered from flutter
+
+Zainab Manack — 04/07/2022
+
+Working on homepage setup
+
+Aashna — 04/07/2022
+
+Checked and polished user stories on Taiga
+
+Aaqib — 04/07/2022
+
+Figured out how to use Circle CI
+
+Fatima - 04/07/2022
+
+Compiled all scrum meetings and works on user stories
+
+mzaidally - 04/07/2022
+
+Worked on java android studio back up plan
+
+Ibrahim - 04/07/2022
+
+Polished and commented code
