@@ -6,12 +6,12 @@ Online Learning Platforms have become increasingly popular. At this moment, onli
 
 Since the use of Online Learning Platforms has increased drastically in the past 2 years alone, teachers and students alike commonly struggle with online learning platforms at their disposal. Here is where we come in! With our android-based application, here are a few of the high level functionalities users will have at their disposal:
 
-Create (teacher) and subscribe to (student) online courses 
-Upload resources to a course (e.g. slides, videos, etc.) (teacher) 
-Rate and comment on a course (student)
-Run quizzes for a course (teacher)
-Ask and answer questions on a forum
-Send notifications to students (teacher) 
+* Create (teacher) and subscribe to (student) online courses 
+* Upload resources to a course (e.g. slides, videos, etc.) (teacher) 
+* Rate and comment on a course (student)
+* Run quizzes for a course (teacher)
+* Ask and answer questions on a forum
+* Send notifications to students (teacher) 
  
 # High Level Functional and Non-Functional Requirements
 
@@ -34,7 +34,8 @@ Students will have the ability to:
 Register a new account
 Login to their existing account if they provide authenticated login details
 Have a homepage with their relevant details and functionality
-System Requirements
+
+### System Requirements
 
 Since the application is android-based it will be able to used on all android devices.
 
