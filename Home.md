@@ -1,0 +1,5 @@
+Welcome to the Wits Academy Wiki!
+
+As a result of the global pandemic we have seen a rise in correspondence learning and a subsequent rise in popularity of online learning platforms. Due to this growth in demand of such platforms we noticed a gap in the market and have thus set out to create an application across all platforms to revolutionise the learning experience. Through this process, Wits Academy was born. 
+
+Through this learning platform we will streamline the experience for both students and teachers alike. It is an interactive platforms that'll allow teachers to upload resources, create quizzes, send notifications and much more. Students will subscribe to courses, take quizzes and have access to resources. Both parties will be able to interact with one another via an interactive forum.
