@@ -1,0 +1,67 @@
+# Purpose, Audience and Scope
+
+Online Learning Platforms have become increasingly popular. At this moment, online learning is becoming a huge catalyser for people and companies to help the adoption of this rapid change in the world. A big challenge is upon learners as they do not know where to put their efforts. With so man online platforms and even more courses it is difficult for users to truly know what to do. We strive to solve the challenges for both students and teachers. An interactive application with extreme legibility and credibility is what the general public needs and thus it is what we will provide. Our application sets out to maximise productivity and reduce frustration and burn-out.
+
+# Overview
+
+Since the use of Online Learning Platforms has increased drastically in the past 2 years alone, teachers and students alike commonly struggle with online learning platforms at their disposal. Here is where we come in! With our android-based application, here are a few of the high level functionalities users will have at their disposal:
+
+Create (teacher) and subscribe to (student) online courses 
+Upload resources to a course (e.g. slides, videos, etc.) (teacher) 
+Rate and comment on a course (student)
+Run quizzes for a course (teacher)
+Ask and answer questions on a forum
+Send notifications to students (teacher) 
+ 
+# High Level Functional and Non-Functional Requirements
+
+## Functional Requirements
+
+Functional requirements define the basic system behaviour. Essentially, they are what the system does or must not do, and can be thought of in terms of how the system responds to inputs. Functional requirements for our application include:
+
+### Teacher-User Requirements
+
+Teachers will have the ability to:
+
+Register a new account
+Login to their existing account if they provide authenticated login details
+Have a homepage with their relevant details and functionality
+
+### Student-User Requirements
+
+Students will have the ability to: 
+
+Register a new account
+Login to their existing account if they provide authenticated login details
+Have a homepage with their relevant details and functionality
+System Requirements
+
+Since the application is android-based it will be able to used on all android devices.
+
+## Non-Functional Requirements 
+
+Non-functional requirements are product properties and focus on user expectations and do not affect the basic functionality of the system. Non-Functional requirements for the Online Learning Platform application include:
+
+### Performance
+
+User must be able to switch between pages on the APP promptly with the speed of their internet connection being the only bottleneck
+Models should have a fast enough response time in order to still provide a good user experience
+
+### Reliability/Availability
+
+The server hosting the application should run without end(except for system maintenance) in order to make the application available at all times of the day, accommodating for all users across the world.
+
+### Usability 
+
+All buttons should be clearly visible in order to make functionality apparent.
+Color scheme will be simple yet contrasting in order to not overwhelm the user but instead provide a visually appealing experience.
+
+### Security
+
+Only users with authenticated login credentials can sign in.
+User passwords must be encrypted
+
+### Scalability
+
+The application should be scalable in order to support many users
+It must be able to support many users simultaneously
