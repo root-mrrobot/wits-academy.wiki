@@ -1,6 +1,6 @@
 Daily Scrum Meetings were done via discord. All text below if from said platform. In person meeting were done multiple times and a record was kept as a matter of meeting minutes. Please find those attached. The duration of sprint 1 ran from 22/03/2022(our initial client meeting) up until 10/04/2022, thus our chats range within that range. Please note there were no online daily check-ins on the days we had in-person/virtual online meetings.
 
-mzaidally — 03/23/2022
+### mzaidally — 03/23/2022
 
 Installed flutter and did a sample project on vs code
 
@@ -32,7 +32,7 @@ Aaqib — 03/23/2022
 
 Created an account on Taiga. Worked on a sample project for Flutter
 
-Fatima — 03/23/2022
+**Fatima — 03/23/2022**
 
 Installed and set up flutter and reconciled meeting minutes
 
