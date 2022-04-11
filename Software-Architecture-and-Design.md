@@ -22,6 +22,8 @@ Once a user opens the web applications he/she will be moved to the login page, i
 
 # Physical View
 
+The Wits Academy App is deployed on an android device where the android versions are from Android 6.0 and up.
+
 ![DeploymentDiagram drawio](https://user-images.githubusercontent.com/93796656/162723107-cfdc97a4-1123-4def-8614-47ba39c7c277.png)
 
 # Use Case Diagrams
