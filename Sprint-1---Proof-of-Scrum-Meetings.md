@@ -316,6 +316,66 @@ Polished and commented code
 
 Worked on linking user information for login/registration to homepage. Ran into multiple issues. Plan on collaborating with Ibrahim and Yusuf to solve issues.
 
+**Yusuf_ — 04/09/2022**
+
+Finished login page on android in java and commented code
+
+**Mikhail — 04/09/2022**
+
+Edited register UI and commented code in java
+
+**Zainab Manack — 04/09/2022**
+
+Edite homepage UI and edited task on taiga
+
+**Aashna — 04/09/2022**
+
+Polished taiga tasks and moved them to testing
+
+**Aaqib — 04/09/2022**
+
+Integrated in GitHub
+
+**Fatima - 04/09/2022**
+
+Made upload to GitHub and completed documentation 
+
+**mzaidally - 04/09/2022**
+
+Worked on java android studio back up plan further and almost completed it
+
+**Ibrahim - 04/09/2022**
+
+Continued to polish and comment code. Made an upload to GitHub
+
+**Mikhail — 04/10/2022**
+
+Uploaded final code for User.java file with polish. All of my work was completed
+
+**Zainab Manack — 04/10/2022**
+
+Worked on navigation bar for next sprint as all my responsibilities were accounted for.
+
+**Aashna — 04/10/2022**
+
+Final upload of testing files and finalised taiga user stories.
+
+**Aaqib — 04/10/2022**
+
+Created new and final release on GitHub
+
+**Fatima - 04/10/2022**
+
+Finished all documentation and uploaded some login test files
+
+**mzaidally - 04/10/2022**
+
+Worked on understanding responsibilities for sprint 2
+
+**Ibrahim - 04/10/2022**
+
+Corrected an error for home page and made final upload
+
 
 
 [Scrum Meeting 1.pdf](https://github.com/root-mrrobot/SD-Project/files/8463670/Scrum.Meeting.1.pdf)
