@@ -72,6 +72,78 @@ In the process on syncing firebase with vscode, created a project called “regi
 
 Attempted syncing firebase with flutter and android studio.
 
+**Yusuf_ — 03/25/2022**
+
+Encountered issues with flutter and dart. Did some research to understand dart better. I plan on doing some database work to make firebase full proof.
+
+**Ibrahim — 03/25/2022**
+
+Did a sample project with flutter and firebase. I plan on starting with the login UI soon.
+
+**Zainab Manack — 03/25/2022**
+
+Completed flutter sample project. Got a better understanding of the platform and plan on starting with main project soon.
+
+**Aaqib — 03/25/2022**
+
+Tried to figure out CodeCoverage. Failed at doing so and proceeded to watch YouTube videos on it.
+
+**Mikhail — 03/25/2022**
+
+Made a logo for application and got feedback. Collaborated with Mzaid to work on firebase.
+
+**Aashna — 03/25/2022**
+
+Added users to taiga. Created some task on Taiga per user story.
+
+**anastakolia — 03/25/2022**
+
+Did a sample reject on flutter. Ran into error and got help from Yusuf.
+
+**mzaidally — 03/25/2022**
+
+Collaborated with Mikhail on Firebase.
+
+**Fatima — 03/25/2022**
+
+Did a sample project and tried to link firebase to flutter.
+
+**Yusuf_ — 03/26/2022**
+
+Worked on understanding flutter dependencies and how to import/implement them
+
+**Mikhail — 03/26/2022**
+
+Worked on UI designs. Plan on getting feedback from the rest of the group.
+
+**Zainab Manack — 03/26/2022**
+
+Worked on setting up flutter again as I got a new laptop
+
+**Aashna — 03/26/2022**
+
+Created sample project and looked at requirements to be met for current documentation.
+
+**Aaqib — 03/26/2022**
+
+Worked on GitHub account and getting familiarised 
+
+**Fatima - 03/26/2022**
+
+Worked on UI design for login plan on getting feedback from the group
+
+**mzaidally - 03/26/2022**
+
+Created java android studio back up plan
+
+**Ibrahim - 03/26/2022**
+
+Created project rough outline to get a better understanding before starting 
+
+**anastakolia — 03/26/2022**
+
+Worked on understanding what is required of us before starting.
+
 **Yusuf_ — 03/27/2022**
 
 Watched vidoes about databases , register and logins
@@ -240,7 +312,19 @@ Worked on java android studio back up plan
 
 Polished and commented code
 
-**anastakolia — 04/06/2022**
+**anastakolia — 04/07/2022**
 
 Worked on linking user information for login/registration to homepage. Ran into multiple issues. Plan on collaborating with Ibrahim and Yusuf to solve issues.
+
+
+
+[Scrum Meeting 1.pdf](https://github.com/root-mrrobot/SD-Project/files/8463670/Scrum.Meeting.1.pdf)
+
+[Scrum Meeting 2 - Sprint Planning.pdf](https://github.com/root-mrrobot/SD-Project/files/8463671/Scrum.Meeting.2.-.Sprint.Planning.pdf)
+
+[Scrum Meeting 3.pdf](https://github.com/root-mrrobot/SD-Project/files/8463672/Scrum.Meeting.3.pdf)
+
+[Scrum Meeting 4.pdf](https://github.com/root-mrrobot/SD-Project/files/8463673/Scrum.Meeting.4.pdf)
+
+[Scrum Meeting 5 - Sprint Review.pdf](https://github.com/root-mrrobot/SD-Project/files/8463674/Scrum.Meeting.5.-.Sprint.Review.pdf)
 
