@@ -1,6 +1,6 @@
 # Introduction 
 
-Following are the high level architectural descriptions including the Logical view, Development view, Process view, and Use case diagrams for the user authentication system within the Wits Academy application, developed by team CtrlAltElite.
+Following are the high level architectural descriptions including the Logical view, Development view, Process view, Physical View, and Use case diagrams for the user authentication system within the Wits Academy application, developed by team CtrlAltElite.
 
 # Logical View
 
@@ -19,6 +19,10 @@ The following component diagram is used to show the relationships between the di
 Once a user opens the web applications he/she will be moved to the login page, if the user enters valid existing user credentials he/she will enter the home page. Otherwise, if the user would like to register to the application, he/she can enter valid registration credentials to create a new account and once the user is created in the database, he/she will be signed in and moved to the home page.
 
 ![ActivityDiagram drawio](https://user-images.githubusercontent.com/93796656/162715391-6321bf30-b936-4be3-9b5b-ea9a5565e21c.png)
+
+# Physical View
+
+![DeploymentDiagram drawio](https://user-images.githubusercontent.com/93796656/162723107-cfdc97a4-1123-4def-8614-47ba39c7c277.png)
 
 # Use Case Diagrams
 
