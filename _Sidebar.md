@@ -7,6 +7,6 @@
 - [[Proposed Software Development Timeline]]
 - [[Proposed Software Stack]]
 - [[Sprint 1 - Proof of Scrum Meetings]]
-- [[Sprint 1 - Test Driven Design]]
+- [[Sprint 1 - Test Driven Development]]
 - [[Sprint 2 - Proof of Scrum Meetings]]
-- [[Sprint 2 - Test Driven Design]]
+- [[Sprint 2 - Test Driven Development]]
