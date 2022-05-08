@@ -10,3 +10,4 @@
 - [[Sprint 1 - Test Driven Development]]
 - [[Sprint 2 - Proof of Scrum Meetings]]
 - [[Sprint 2 - Test Driven Development]]
+- [[Sprint 2 - Logical View Class Diagrams]]
