@@ -78,19 +78,19 @@ Completed navigation bar backend. Working on frontend
 
 **Aaqib — 04/13/2022**
 
-Tried to figure out CodeCoverage. Failed at doing so and proceeded to watch YouTube videos on it.
+Tried to figure out CodeCoverage as it was not working
 
 **Mikhail — 04/13/2022**
 
-Made a logo for application and got feedback. Collaborated with Mzaid to work on firebase.
+Worked on frontend for teacher view
 
 **Aashna — 04/13/2022**
 
-Added users to taiga. Created some task on Taiga per user story.
+Worked on pop-up for individual courses
 
 **anastakolia — 04/13/2022**
 
-Did a sample reject on flutter. Ran into error and got help from Yusuf.
+Dia a sample project to understand a spinner
 
 **mzaidally — 04/13/2022**
 
@@ -98,11 +98,11 @@ Collaborated with Mikhail on Firebase.
 
 **Fatima — 04/13/2022**
 
-Did a sample project and tried to link firebase to flutter.
+Worked on pop-up for student courses
 
 **Yusuf_ — 04/14/2022**
 
-Worked on understanding flutter dependencies and how to import/implement them
+Attempted a subscriptions table
 
 **Mikhail — 04/14/2022**
 
@@ -110,15 +110,15 @@ Worked on UI designs. Plan on getting feedback from the rest of the group.
 
 **Zainab Manack — 04/14/2022**
 
-Worked on setting up flutter again as I got a new laptop
+Worked on setting up android studio again as I got a new laptop
 
 **Aashna — 04/14/2022**
 
-Created sample project and looked at requirements to be met for current documentation.
+Looked at requirements to be met for current documentation on taiga
 
 **Aaqib — 04/14/2022**
 
-Worked on GitHub account and getting familiarised 
+Worked on account pages
 
 **Fatima - 04/14/2022**
 
@@ -126,11 +126,11 @@ Worked on UI design for login plan on getting feedback from the group
 
 **mzaidally - 04/14/2022**
 
-Created java android studio back up plan
+Created more classes for getter and setter
 
 **Ibrahim - 04/14/2022**
 
-Created project rough outline to get a better understanding before starting 
+Created project rough outline to get a better understanding before continuing
 
 **anastakolia — 04/14/2022**
 
@@ -138,15 +138,15 @@ Worked on understanding what is required of us before starting.
 
 **Yusuf_ — 04/15/2022**
 
-Watched vidoes about databases , register and logins
+Watched videos about uploading and retrieving images
 
 **mzaidally — 04/15/2022**
 
-Creating the database in firebase
+Worked on firebase as it was crashing
 
 **Yusuf_ — 04/16/2022**
 
-Installed android studio and researched hive
+Contemplated using a new database platform
 
 **Zainab Manack — 04/16/2022**
 
@@ -158,11 +158,11 @@ Installed android studio and researched hive
 
 **anastakolia — 04/16/2022**
 
-Installed Android Studio Installed Flutter Created an account on Taiga
+Edited my tasks on taiga
 
 **Zainab Manack — 04/16/2022**
 
-Installed Flutter
+Edited my taiga tasks
 
 **Yusuf_ — 04/17/2022**
 
@@ -170,11 +170,11 @@ Read over SD notes
 
 **anastakolia — 04/17/2022**
 
-Did a sample Flutter project
+Read over SD notes as well
 
 **Aaqib — 04/17/2022**
 
-Working on a Flutter-Firebase sample project
+Working on a Firebase sample project to re-familiarise as I was getting many errors
 
 **Yusuf_ — 04/17/2022**
 
@@ -186,7 +186,7 @@ Did a sample android studio project and created a taiga account
 
 **mzaidally — 04/18/2022**
 
-Studied SD to help with Projecy
+Studied SD to help with Project
 
 **Aaqib — 04/18/2022**
 
@@ -194,19 +194,17 @@ Done a sample project in Android Studio
 
 **anastakolia — 04/18/2022**
 
-Did a sample Java project in Android Studio
-
 **mzaidally — 04/19/2022**
 
 Stressful day working on the project at campus but made a lot of headway
 
 **Yusuf_ — 04/19/2022**
 
-Trying to get firebase to work with vs code
+Continues working on project at campus
 
 **Aaqib — 04/19/2022**
 
-Working on connecting firebase to app
+Plan on working on account page by retrieving email.
 
 **anastakolia — 04/19/2022**
 
@@ -238,7 +236,7 @@ Set up Google drive and document for documentation. Attempted some code in flutt
 
 **mzaidally — 04/21/2022**
 
-On the verge of finishing register login and homepage
+On the verge of finishing course upload to firebase
 
 **Zainab Manack — 04/21/2022**
 
@@ -514,39 +512,31 @@ Worked on understanding what is required of us before starting.
 
 **Yusuf_ — 04/28/2022**
 
-Watched vidoes about databases , register and logins
+Watched vidoes about databases and image retrieval
 
 **mzaidally — 04/29/2022**
 
-Creating the database in firebase
+Did a TeamViewer session with other member to work on teacher view
 
 **Yusuf_ — 04/29/2022**
 
-Installed android studio and researched hive
+Did a TeamViewer session with other member to work on teacher view
 
 **Zainab Manack — 04/29/2022**
 
-Installed android studio and researched hive
+Continued test cases
 
 **Aaqib — 04/29/2022**
 
-Installed android studio and researched hive
+Plan on working on settings page
 
 **anastakolia — 04/29/2022**
 
-Installed Android Studio Installed Flutter Created an account on Taiga
-
-**Zainab Manack — 04/30/2022**
-
-Installed Flutter
+Installed Android Studio Installed Flutter Created an account on Taiga as my laptop crashed
 
 **Yusuf_ — 04/30/2022**
 
 Read over SD notes
-
-**anastakolia — 04/30/2022**
-
-Did a sample Flutter project
 
 **Aaqib — 04/30/2022**
 
@@ -564,25 +554,13 @@ Did a sample android studio project and created a taiga account
 
 Studied SD to help with Projecy
 
-**Aaqib — 04/30/2022**
-
-Done a sample project in Android Studio
-
-**anastakolia — 05/01/2022**
-
-Did a sample Java project in Android Studio
-
 **mzaidally — 05/01/2022**
 
 Stressful day working on the project at campus but made a lot of headway
 
 **Yusuf_ — 05/01/2022**
 
-Trying to get firebase to work with vs code
-
-**Aaqib — 05/01/2022**
-
-Working on connecting firebase to app
+Did a TeamViewer session with other member to work on teacher view
 
 **anastakolia — 05/01/2022**
 
@@ -594,11 +572,11 @@ Hey guys. Can everyone please send an update of what they’ve done over the wee
 
 **Yusuf_ — 05/02/2022**
 
-Leaned theory Begin login UI and wait for register page to be done to begin with code (edited)
+Did a TeamViewer session with other member to work on teacher view
 
 **anastakolia — 05/02/2022**
 
-Played around with some templates for the home page (edited)
+Played around with some templates for the home page
 
 **Zainab Manack — 05/02/2022**
 
@@ -610,11 +588,11 @@ Looked at different templates for home page ui
 
 **Fatima — 05/02/2022**
 
-Set up Google drive and document for documentation. Attempted some code in flutter to understand how it works. Plans for the week ahead(for everyone including me) include finishing up the major components by Friday and updating documentation as we go. The weekend will be used for final touches such as testing and overall polish.
+Worked on architecture and design document. Attempted some code in flutter to understand how it works. Plans for the week ahead(for everyone including me) include finishing up the major components by Friday and updating documentation as we go. The weekend will be used for final touches such as testing and overall polish.
 
 **mzaidally — 05/03/2022**
 
-On the verge of finishing register login and homepage
+On the verge of finishing teacher home page
 
 **Zainab Manack — 05/03/2022**
 
@@ -622,11 +600,11 @@ Continued working on a homepage design. Plan to complete a basic homepage layout
 
 **Fatima — 05/03/2022**
 
-Worked on requirements documentation as well as meeting minutes and fixing a error with android studio and flutter import. Encountered no errors however it did take a while. Plan to work on the register page page design tomorrow.
+Worked on requirements documentation as well as meeting minutes and fixing a error with android studio and firebase import. Encountered no errors however it did take a while. Plan to work on the register page page design tomorrow.
 
 **Aashna — 05/03/2022**
 
-Resolved all flutter and firebase version issues. Plan to work on register page's backend tomorrow.
+Resolved all firebase version issues. Plan to work on register page's backend tomorrow.
 
 **Aaqib — 05/03/2022**
 
@@ -690,11 +668,11 @@ Installed and set up flutter and reconciled meeting minutes
 
 **Yusuf_ — 05/05/2022**
 
-Made a taiga account,done a sample project on flutter
+Made headway with subscriptions.
 
 **Ibrahim — 05/05/2022**
 
-Watched videos about flutter
+Did a TeamViewer session with other member to work on teacher view
 
 **Zainab Manack — 05/05/2022**
 
@@ -706,11 +684,11 @@ Watched videos about Flutter and Taiga
 
 **Mikhail — 05/05/2022**
 
-Did a sample project from a website and tried to understand dart.
+Did a TeamViewer session with other member to work on teacher view
 
 **Aashna — 05/05/2022**
 
-Created Taiga account, created a SCRUM project on Taiga and added user stories to backlog.
+Created a SCRUM project on Taiga and added user stories to backlog.
 
 **anastakolia — 05/05/2022**
 
@@ -718,7 +696,7 @@ Set up flutter with IDE. Plan on doing a sample project
 
 **mzaidally — 05/05/2022**
 
-In the process on syncing firebase with vscode, created a project called “register” on firebase
+In the process on make commits and commenting code out
 
 **Fatima — 05/05/2022**
 
@@ -726,75 +704,67 @@ Attempted syncing firebase with flutter and android studio.
 
 **Yusuf_ — 05/06/2022**
 
-Encountered issues with flutter and dart. Did some research to understand dart better. I plan on doing some database work to make firebase full proof.
+Encountered issues with image retrieval in student view
 
 **Ibrahim — 05/06/2022**
 
-Did a sample project with flutter and firebase. I plan on starting with the login UI soon.
+Created test cases for teacher view
 
 **Zainab Manack — 05/06/2022**
 
-Completed flutter sample project. Got a better understanding of the platform and plan on starting with main project soon.
+Worked on commenting my code
 
 **Aaqib — 05/06/2022**
 
-Tried to figure out CodeCoverage. Failed at doing so and proceeded to watch YouTube videos on it.
+Tried to figure out CodeCoverage.
 
 **Mikhail — 05/06/2022**
 
-Made a logo for application and got feedback. Collaborated with Mzaid to work on firebase.
+Worked via TeamViewer with Mzaid and Joe
 
 **Aashna — 05/06/2022**
 
-Added users to taiga. Created some task on Taiga per user story.
-
-**anastakolia — 05/06/2022**
-
-Did a sample reject on flutter. Ran into error and got help from Yusuf.
+Added backlog items to taiga
 
 **mzaidally — 05/06/2022**
 
-Collaborated with Mikhail on Firebase.
+Collaborated with Fatima on UML diagram
 
 **Fatima — 05/06/2022**
 
-Did a sample project and tried to link firebase to flutter.
+Worked on UML diagrams
 
 **Yusuf_ — 05/07/2022**
 
-Worked on understanding flutter dependencies and how to import/implement them
+Commented code for image retrieval
 
 **Mikhail — 05/07/2022**
 
-Worked on UI designs. Plan on getting feedback from the rest of the group.
+Forked on front end to add a course
 
 **Zainab Manack — 05/07/2022**
 
-Worked on setting up flutter again as I got a new laptop
+Worked on navigation test cases
 
 **Aashna — 05/07/2022**
 
-Created sample project and looked at requirements to be met for current documentation.
+Finalised taiga tasks.
 
 **Aaqib — 05/07/2022**
 
-Worked on GitHub account and getting familiarised 
+Worked on GitHub account 
 
 **Fatima - 05/07/2022**
 
-Worked on UI design for login plan on getting feedback from the group
+Attempted to add image to list view student view
 
 **mzaidally - 05/07/2022**
 
-Created java android studio back up plan
+Made a pull request with front end of homepage
 
 **Ibrahim - 05/07/2022**
 
-Created project rough outline to get a better understanding before starting 
-
-**anastakolia — 05/07/2022**
-
-Worked on understanding what is required of us before starting.
+Made a commit with commented code
 
 [Sprint 2 - Planning.pdf](https://github.com/root-mrrobot/SD-Project/files/8649197/Sprint.2.-.Planning.pdf)
 
