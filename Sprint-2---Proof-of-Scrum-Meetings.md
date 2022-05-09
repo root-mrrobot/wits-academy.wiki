@@ -805,7 +805,11 @@ Created project rough outline to get a better understanding before starting
 Worked on understanding what is required of us before starting.
 
 [Sprint 2 - Planning.pdf](https://github.com/root-mrrobot/SD-Project/files/8649197/Sprint.2.-.Planning.pdf)
+
 [Sprint 2 - Sprint Review.pdf](https://github.com/root-mrrobot/SD-Project/files/8649199/Sprint.2.-.Sprint.Review.pdf)
+
 [Sprint 2 - Retrospective.pdf](https://github.com/root-mrrobot/SD-Project/files/8649198/Sprint.2.-.Retrospective.pdf)
+
 [Sprint 2 - Backlog Refinement.pdf](https://github.com/root-mrrobot/SD-Project/files/8649196/Sprint.2.-.Backlog.Refinement.pdf)
+
 
