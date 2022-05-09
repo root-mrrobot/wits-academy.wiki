@@ -58,3 +58,32 @@ Use Case Diagram:
 
 ***
 
+|Use Case Name   |Landing Home Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to either the student or student view <br /> -The user will be able to use the platforms services in either view|
+
+Brief Description
+
+The user is prompted to between proceeding as a teacher or a student. The decide upon which to proceed as and press the corresponding button, it gets validated and the user is successfully redirected to the homepage of either view.
+
+Basic Flow
+
+User presses the button of which they choose to proceed as (teacher or student)
+The system validates the clicked button
+The user is redirected to the homepage of the view that they have selected
+
+Exceptions:
+
+The user does not choose to proceed as either.
+The system is offline
+
+Use Case Diagram:
+
+![LandingHomePage](https://user-images.githubusercontent.com/93796656/167355785-4a6bac78-7edc-4765-9289-799c29b56916.png)
+
+***
+
+
