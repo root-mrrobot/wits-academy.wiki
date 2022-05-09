@@ -1,1 +1,2 @@
-Vidavf
+An architectural style (or architectural pattern) is a general, reusable solution to a commonly occurring problem in software architecture within a given context.
+In out given application we have a client-server architectural style.
