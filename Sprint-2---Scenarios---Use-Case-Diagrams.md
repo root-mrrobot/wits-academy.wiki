@@ -1,1 +1,60 @@
-dsacxadw
+***
+
+|Use Case Name   |Registration|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to create an account on the platform|
+|Preconditions   |-The user must have access to an internet connection <br />-The user must have access to the platform|
+|Postconditions  |-The user's details will be stores in the database <br /> -The user will be able to login with these credentials.| 
+
+Brief Description
+
+The user is prompted to create an account on the platform. They enter their details, it gets validated and the registration is successful
+
+Basic Flow:
+
+User enters details into registration fields
+The system validates and verifies the details and stores details in a database
+The system creates an account for the user
+The user is able to login with these credentials
+
+Exceptions:
+
+The user enters invalid information
+The user already has an account
+The system is offline
+
+Use Case Diagram: 
+  
+![Registration](https://user-images.githubusercontent.com/93796656/167353768-fe9bb79b-8a98-460b-9cfc-dcba146f325c.png)
+          
+***
+
+|Use Case Name   |Login|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to log into platform|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform|
+|Postconditions  |-The user's will be redirected to the home landing page <br /> -The user will be able to use the platforms services|
+
+Brief Description
+
+The user is prompted to enter their login credentials on the platform. They enter their details, it gets validated and the login is successful
+
+Basic Flow
+
+User enters details into login fields
+The system validates and verifies the credentials against that in a database
+The user is redirected to the home landing page
+
+Exceptions:
+
+The user enters invalid credentials
+The system is offline
+
+Use Case Diagram:
+
+![Login](https://user-images.githubusercontent.com/93796656/167354037-4800298d-8e0f-4a4f-a7b0-9f222cb13874.png)
+
+***
+
