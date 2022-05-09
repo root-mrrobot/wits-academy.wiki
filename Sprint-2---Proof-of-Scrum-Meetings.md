@@ -2,87 +2,79 @@ Daily Scrum Meetings were done via discord. All text below are from said platfor
 
 **mzaidally — 04/11/2022**
 
-Installed flutter and did a sample project on vs code
+worked on firebase fetching of user name
 
 **Zainab Manack — 04/11/2022**
 
-Installed and set up Flutter (edited)
+Worked on teacher navigation bay
 
 **Ibrahim — 04/11/2022**
 
-Decided on an ide to use and tested out flutter
+Helped Fatima with landing homepage
 
 **Yusuf_ — 04/11/2022**
 
-Installed,setup flutter
+Set up teacher homepage
 
 **Mikhail — 04/11/2022**
 
-Installed flutter and set it up. Plan on doing a sample project.
-
-**anastakolia — 04/11/2022**
-
-Installed flutter. Created an account on Taiga. 
+Helped Yusuf. with teacher homepage
 
 **Aashna — 04/11/2022**
 
-Installed & set up Flutter
+Created tasks on Taiga
 
 **Aaqib — 04/11/2022**
 
-Created an account on Taiga. Worked on a sample project for Flutter
+Merged pull request
 
 **Fatima — 04/11/2022**
 
-Installed and set up flutter and reconciled meeting minutes
+Wrote down meeting minutes for sprint planning
 
 **Yusuf_ — 04/12/2022**
 
-Made a taiga account,done a sample project on flutter
+Decided on categories to set for courses
 
 **Ibrahim — 04/12/2022**
 
-Watched videos about flutter
+Found images for landing home page
 
 **Zainab Manack — 04/12/2022**
 
-Started a sample flutter project
+Continues working on navigation
 
 **Aaqib — 04/12/2022**
 
-Watched videos about Flutter and Taiga
+Worked on front end for account pages
 
 **Mikhail — 04/12/2022**
 
-Did a sample project from a website and tried to understand dart.
+Worked with Mzaid to write courses to database
 
 **Aashna — 04/12/2022**
 
-Created Taiga account, created a SCRUM project on Taiga and added user stories to backlog.
-
-**anastakolia — 04/12/2022**
-
-Set up flutter with IDE. Plan on doing a sample project
+Assigned taiga tasks to users
 
 **mzaidally — 04/12/2022**
 
-In the process on syncing firebase with vscode, created a project called “register” on firebase
+Watched YouTube videos on fragments and how they differ from normal activity
 
 **Fatima — 04/12/2022**
 
-Attempted syncing firebase with flutter and android studio.
+Worked on student navigation
 
 **Yusuf_ — 04/13/2022**
 
-Encountered issues with flutter and dart. Did some research to understand dart better. I plan on doing some database work to make firebase full proof.
+Encountered issues with flutter and courses. Working to resolve the issue
 
 **Ibrahim — 04/13/2022**
 
-Did a sample project with flutter and firebase. I plan on starting with the login UI soon.
+Worked on backend for student homepage
 
 **Zainab Manack — 04/13/2022**
 
-Completed flutter sample project. Got a better understanding of the platform and plan on starting with main project soon.
+Completed navigation bar backend. Working on frontend
 
 **Aaqib — 04/13/2022**
 
