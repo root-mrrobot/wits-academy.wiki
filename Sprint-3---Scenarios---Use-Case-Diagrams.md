@@ -89,7 +89,7 @@ The system is offline
 
 ***
 
-|Use Case Name   |Student View|
+|Use Case Name   |Student View (Described further below)|
 |----------------|----------|
 |Initiating Actor|User|
 |Triggering Event|User desires to act as a student and have access to services available to students|
@@ -118,7 +118,138 @@ User is in teacher view
 
 ***
 
-|Use Case Name   |Teacher View|
+|Use Case Name   |Student Homepage|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to act as a student and have access to services available to students <br /> -User desires to view Student Homepage|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to student homepage <br /> -The user will be able to use the platforms services in student homepage|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Homepage. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. That being said, if on any other page it is always possible to navigate back to the student homepage. In this fragment the user will be able to view all courses available for subscriptions well as filter them by categories. Along with this, a user can click upon a single course to trigger a pop-up to render and display a summary of course related content.
+
+**Basic Flow**
+
+User is on the set default of the student view(student homepage) or uses the navigation bar to select the homepage.
+If the user navigates to the student home page, the first system validates the clicked button and the user is then directed to the correct fragment.
+The user now has access to all functionality of the student homepage.
+Here the student can view all available course, filter course by category and click on courses to enable a pop-up to view further relevant course information.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+**Use Case Diagram:**
+
+![StudentHomePage drawio](https://user-images.githubusercontent.com/93796656/169717921-b7ab190a-feb9-4395-9fda-dc67ee9160ba.png)
+
+
+***
+
+|Use Case Name   |Course Pop-Up (Part of Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to view course summary <br /> -User desires Subscribe to course|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must NOT be in subscribed to the course already|
+|Postconditions  |-The user's will have access to course contents/resources <br /> -The user will be able to use the platforms services in the course|
+
+**Brief Description**
+
+The user is initially on the student homepage. The user has chosen to further view a course summary. By clicking on individual course, the course pop-up is generated and displayed with further course information as well as an opportunity to subscribe provided the user is not already subscribed. The user is also able to exit the course pop-up whether they've subscribed or not. If a user chooses to subscribe this is added to their subscriptions and is written to the database.
+
+**Basic Flow**
+
+User is on the set default of the student view(student homepage) or uses the navigation bar to select the homepage.
+User selects a course and the system validates which course has been clicked.
+Once validated all course specific information is collected and displayed in the course pop-up. Along with a subscribe button and an exit button.
+The user now has access to all functionality of the course.
+The course is now added to the students subscriptions and the user cannot click the subscribe button again.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is already subscribed to course
+
+**Use Case Diagram:**
+
+![CoursePopUp drawio](https://user-images.githubusercontent.com/93796656/169717907-553d459f-d34a-4cfe-810f-84155f768873.png)
+
+
+***
+
+|Use Case Name   |Student Subscriptions Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Subscriptions Page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to its subscriptions <br /> -The user will be able to use the platforms services in student view on his/hers subscriptions|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Subscriptions Page they have to select that that in the bottom navigation bar. In this fragment a user can view all their subscribed to courses and click on each individual course to view all subsequent and relevant course information and resources.
+
+**Basic Flow**
+
+User uses the navigation bar to select the subscriptions page.
+The system validates the clicked button and the user is then redirected to the correct fragment.
+The user now has access to all functionality of the student subscriptions page.
+If a course is clicked a new page is generated with a summary of course content and the user can exit this page or proceed through the selected course.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+**Use Case Diagram:**
+
+![StudentSubscriptionsPage drawio](https://user-images.githubusercontent.com/93796656/169716720-580b87ae-cc3d-4e54-8ac8-f02405fa15bb.png)
+
+
+***
+
+|Use Case Name   |Student Account Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Account Page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to its account and account information <br /> -The user will be able to use the platforms services in student view on his/hers account|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Account Page they have to select that that in the bottom navigation bar. In this fragment a user can view the email that is linked to their account and upload/view their profile picture. A user is also able to switch to teacher view via a toggle button and logout of the application.
+
+**Basic Flow**
+
+User uses the navigation bar to select the account page.
+The system validates the clicked button and the user is then redirected to the correct fragment.
+The user now has access to all functionality of the student account page.
+User can switch over to teacher view via the toggle button and is redirected to the Teacher HomePage after the system validates the clicked button.
+The User can logout. Once system validates that the logout button was selected the user is logged out and taken to the login activity.
+The User can upload a profile picture and view this in the account page.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+**Use Case Diagram:**
+
+![StudentAccountPage drawio](https://user-images.githubusercontent.com/93796656/169717116-096babbf-0065-4d2e-939f-67b060d4ca22.png)
+
+
+***
+
+|Use Case Name   |Teacher View (Described further below)|
 |----------------|----------|
 |Initiating Actor|User|
 |Triggering Event|User desires to act as a teacher and have access to services available to teachers|
@@ -144,5 +275,260 @@ User is in student view
 **Use Case Diagram:**
 
 ![TeacherView drawio](https://user-images.githubusercontent.com/93796656/167381244-a347e500-044f-42d1-a9c9-d924c6a51ee3.png)
+
+***
+
+|Use Case Name   |Teacher Homepage|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to act as a student and have access to services available to students <br /> -User desires to view Student Homepage|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to student homepage <br /> -The user will be able to use the platforms services in student homepage|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Homepage. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. That being said, if on any other page it is always possible to navigate back to the student homepage. In this fragment the user will be able to view all courses available for subscriptions well as filter them by categories. Along with this, a user can click upon a single course to trigger a pop-up to render and display a summary of course related content.
+
+**Basic Flow**
+
+User is on the set default of the student view(student homepage) or uses the navigation bar to select the homepage.
+If the user navigates to the student home page, the first system validates the clicked button and the user is then directed to the correct fragment.
+The user now has access to all functionality of the student homepage.
+Here the student can view all available course, filter course by category and click on courses to enable a pop-up to view further relevant course information.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+**Use Case Diagram:**
+
+
+
+***
+
+|Use Case Name   |Teacher Subscriptions Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Subscriptions Page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to its subscriptions <br /> -The user will be able to use the platforms services in student view on his/hers subscriptions|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Subscriptions Page they have to select that that in the bottom navigation bar. In this fragment a user can view all their subscribed to courses and click on each individual course to view all subsequent and relevant course information and resources.
+
+**Basic Flow**
+
+User uses the navigation bar to select the subscriptions page.
+The system validates the clicked button and the user is then redirected to the correct fragment.
+The user now has access to all functionality of the student subscriptions page.
+If a course is clicked a new page is generated with a summary of course content and the user can exit this page or proceed through the selected course.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+**Use Case Diagram:**
+
+
+
+
+***
+
+|Use Case Name   |Teacher Account Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Account Page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to its account and account information <br /> -The user will be able to use the platforms services in student view on his/hers account|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Account Page they have to select that that in the bottom navigation bar. In this fragment a user can view the email that is linked to their account and upload/view their profile picture. A user is also able to switch to teacher view via a toggle button and logout of the application.
+
+**Basic Flow**
+
+User uses the navigation bar to select the account page.
+The system validates the clicked button and the user is then redirected to the correct fragment.
+The user now has access to all functionality of the student account page.
+User can switch over to teacher view via the toggle button and is redirected to the Teacher HomePage after the system validates the clicked button.
+The User can logout. Once system validates that the logout button was selected the user is logged out and taken to the login activity.
+The User can upload a profile picture and view this in the account page.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+**Use Case Diagram:**
+
+![TeacherAccountPage drawio](https://user-images.githubusercontent.com/93796656/169717429-09e3ca6d-758e-4098-a4aa-46b2c8a257fb.png)
+
+
+***
+***
+
+|Use Case Name   |Student Account Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Account Page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to its account and account information <br /> -The user will be able to use the platforms services in student view on his/hers account|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Account Page they have to select that that in the bottom navigation bar. In this fragment a user can view the email that is linked to their account and upload/view their profile picture. A user is also able to switch to teacher view via a toggle button and logout of the application.
+
+**Basic Flow**
+
+User uses the navigation bar to select the account page.
+The system validates the clicked button and the user is then redirected to the correct fragment.
+The user now has access to all functionality of the student account page.
+User can switch over to teacher view via the toggle button and is redirected to the Teacher HomePage after the system validates the clicked button.
+The User can logout. Once system validates that the logout button was selected the user is logged out and taken to the login activity.
+The User can upload a profile picture and view this in the account page.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+**Use Case Diagram:**
+
+![StudentAccountPage drawio](https://user-images.githubusercontent.com/93796656/169717116-096babbf-0065-4d2e-939f-67b060d4ca22.png)
+
+
+***
+
+|Use Case Name   |Teacher View (Described further below)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to act as a teacher and have access to services available to teachers|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in teacher view|
+|Postconditions  |-The user's will have access to teacher view <br /> -The user will be able to use the platforms services in teacher view|
+
+**Brief Description**
+
+The user has chosen to be a teacher in teacher view in this instance. There is a lot of functionality available in the teacher view. Using the navigation bar you can either be on the homepage adding a course as a teacher, the courses page viewing the courses you have created to the account page viewing your account and being able to change to student view. When any button is pressed it gets validated and the user is the successfully redirected to the subsequent page.
+
+**Basic Flow**
+
+User presses the navigation button of which fragment they wish to view
+The system validates the clicked button
+The user is redirected to the correct fragment that they have selected and the user now has access to all functionality of said fragment.
+
+**Exceptions:**
+
+The system is offline
+
+User is in student view
+
+**Use Case Diagram:**
+
+![TeacherView drawio](https://user-images.githubusercontent.com/93796656/167381244-a347e500-044f-42d1-a9c9-d924c6a51ee3.png)
+
+***
+
+|Use Case Name   |Teacher Homepage|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to act as a student and have access to services available to students <br /> -User desires to view Student Homepage|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to student homepage <br /> -The user will be able to use the platforms services in student homepage|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Homepage. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. That being said, if on any other page it is always possible to navigate back to the student homepage. In this fragment the user will be able to view all courses available for subscriptions well as filter them by categories. Along with this, a user can click upon a single course to trigger a pop-up to render and display a summary of course related content.
+
+**Basic Flow**
+
+User is on the set default of the student view(student homepage) or uses the navigation bar to select the homepage.
+If the user navigates to the student home page, the first system validates the clicked button and the user is then directed to the correct fragment.
+The user now has access to all functionality of the student homepage.
+Here the student can view all available course, filter course by category and click on courses to enable a pop-up to view further relevant course information.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+**Use Case Diagram:**
+
+
+
+***
+
+|Use Case Name   |Teacher Subscriptions Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Subscriptions Page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to its subscriptions <br /> -The user will be able to use the platforms services in student view on his/hers subscriptions|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Subscriptions Page they have to select that that in the bottom navigation bar. In this fragment a user can view all their subscribed to courses and click on each individual course to view all subsequent and relevant course information and resources.
+
+**Basic Flow**
+
+User uses the navigation bar to select the subscriptions page.
+The system validates the clicked button and the user is then redirected to the correct fragment.
+The user now has access to all functionality of the student subscriptions page.
+If a course is clicked a new page is generated with a summary of course content and the user can exit this page or proceed through the selected course.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+**Use Case Diagram:**
+
+
+
+
+***
+
+|Use Case Name   |Teacher Account Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Account Page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view|
+|Postconditions  |-The user's will have access to its account and account information <br /> -The user will be able to use the platforms services in student view on his/hers account|
+
+**Brief Description**
+
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Account Page they have to select that that in the bottom navigation bar. In this fragment a user can view the email that is linked to their account and upload/view their profile picture. A user is also able to switch to teacher view via a toggle button and logout of the application.
+
+**Basic Flow**
+
+User uses the navigation bar to select the account page.
+The system validates the clicked button and the user is then redirected to the correct fragment.
+The user now has access to all functionality of the student account page.
+User can switch over to teacher view via the toggle button and is redirected to the Teacher HomePage after the system validates the clicked button.
+The User can logout. Once system validates that the logout button was selected the user is logged out and taken to the login activity.
+The User can upload a profile picture and view this in the account page.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+**Use Case Diagram:**
+
+![TeacherAccountPage drawio](https://user-images.githubusercontent.com/93796656/169717429-09e3ca6d-758e-4098-a4aa-46b2c8a257fb.png)
+
 
 ***
