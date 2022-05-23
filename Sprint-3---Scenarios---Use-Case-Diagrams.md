@@ -149,7 +149,7 @@ User is in teacher view
 
 ***
 
-|Use Case Name   |Course Pop-Up (Part of Student View)|
+|Use Case Name   |Course Pop-Up (Student View)|
 |----------------|----------|
 |Initiating Actor|User|
 |Triggering Event|User desires to view course summary <br /> -User desires Subscribe to course|
@@ -192,7 +192,7 @@ User is already subscribed to course
 
 **Brief Description**
 
-The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Subscriptions Page they have to select that that in the bottom navigation bar. In this fragment a user can view all their subscribed to courses and click on each individual course to view all subsequent and relevant course information and resources.
+The user has chosen to be a student in student view in this instance. There is a lot of functionality available in the student view, one of which is the student homepage. Using the navigation bar you can either be on the homepage viewing all courses, the subscriptions page viewing your subscriptions to the account page viewing your account and being able to change to teacher view. In this instance we will be looking at the Student Subscriptions Page. The navigation bar default is set to the home page, thus when first in student view, this is the page you will initially be one. For a user to be on the Student Subscriptions Page they have to select that that in the bottom navigation bar. In this fragment a user can view all their subscribed to courses and click on each individual course to view a course overview and moving forward all subsequent and relevant course information and resources.
 
 **Basic Flow**
 
@@ -212,6 +212,112 @@ User is not subscribed to any courses
 **Use Case Diagram:**
 
 ![StudentSubscriptionsPage drawio](https://user-images.githubusercontent.com/93796656/169716720-580b87ae-cc3d-4e54-8ac8-f02405fa15bb.png)
+
+
+***
+
+|Use Case Name   |Course Overview (of Subscribed to Courses)(Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Subscriptions Page <br /> -User User desires to view a specific course that they are subscribed to|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to a least one course|
+|Postconditions  |-The user's will have access to the course it is subscribed to <br /> -The user will be able to use the platforms services in student view of specific clicked upon course|
+
+**Brief Description**
+
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user clicks upon desired course and, once system validates, the user is then taken to a course over page with a summary of information and a button allowing the student to proceed and look through the courses contents. This button will take the user to view the topics available in the course.
+
+**Basic Flow**
+
+User is on subscriptions Page.
+The user now selects a course from the list that they wish to view.
+The system validates the clicked course and the user is then redirected to the correct page.
+The user is now on the course overview page and is able to click a button and further view the course contents
+If the course contents button is clicked the user is take to another activity with relevant content.
+There are 2 other buttons, a unsubscribe button and a rate button. Both of these do not have functionality at the current  moment.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+**Use Case Diagram:**
+
+![CourseOverviewStudentView drawio](https://user-images.githubusercontent.com/93796656/169763110-415b8a9f-555e-42ea-a706-bf81042e2520.png)
+
+
+***
+
+|Use Case Name   |Course Topics (of Subscribed to Courses)(Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires view a specific course that they are subscribed to as well as its contents|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to at least one course <br /> -There must be course content available for selected course|
+|Postconditions  |-The user's will have access to course topics and resources <br /> -The user will be able to use the platforms services in student view on his/hers subscribed to courses <br /> -The user will be able to download resources|
+
+**Brief Description**
+
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and has selected the option to further view the courses contents. Upon this decision the user is then taken to the course topics fragment. This displays all topics available to the user and when a topic is clicked it takes you to the resources fro a specific topic.
+
+**Basic Flow**
+
+User is on course overview page.
+The user now selects the button to view the course content.
+The system validates the clicked button and the user is then redirected to the correct page.
+The user is now on the course topics page and is able to click a topic and further view the topics resources.
+If the a topic is clicked a new activity will be generate to display the course resources.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+The teacher has not yet set any course topics as yet
+
+**Use Case Diagram:**
+
+![SubbedCourseTopics drawio](https://user-images.githubusercontent.com/93796656/169765456-5e7460b0-bbae-4896-9791-2f777e4125b8.png)
+
+
+***
+
+|Use Case Name   |Course Resources (of Subscribed to Courses)(Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires view a specific course that they are subscribed to as well as its topics and then its resources|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to at least one course <br /> -There must be course content available for selected course|
+|Postconditions  |-The user's will have access to resources <br /> -The user will be able to use the platforms services in student view on his/hers subscribed to courses resources <br /> -The user will be able to download resources|
+
+**Brief Description**
+
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and and has selected the option to further view the courses contents. Once on the topics page the user selects a specific topic and is then redirected to the course resources page, if validation is successful. Here, all resources specific to the topic and course are displayed. This displays all PDF and Video resources in list view. When a single resource id clicked, it is then dowloaded upon the users device.
+
+**Basic Flow**
+
+User is on course topics page.
+The user now selects a specific topic from the list which is then validation.
+If validation is successful, the user is then redirected to the correct page.
+The user is now on the course resources page and is able to click a resource (PDF or Video) and the resource is downloaded to their device.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+The teacher has not yet set any resources for selected course topic.
+
+**Use Case Diagram:**
+
+![CourseResourcesStudentView drawio](https://user-images.githubusercontent.com/93796656/169765587-13f9e3cc-a916-4910-b52c-75531a4e4eb3.png)
 
 
 ***
