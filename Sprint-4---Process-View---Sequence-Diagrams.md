@@ -14,6 +14,16 @@ Once a user clicks on either teacher or student view, they will be redirected to
 
 Once a student has subscribed to a course the student has access to the course content. If there is a quiz under a topic, the student may access and answer said quiz. By clicking the start quiz button the student may begin answering the quiz. Each question and their respective answers are displayed, the student may choose one answer out of 4. When the student is done with the quiz, a grade is displayed.
 
+
+
+
+
+![Rate a Course - Student](https://user-images.githubusercontent.com/69871842/172140408-80221993-9091-48f1-a149-5635b95f9ca1.png)
+
+
+A Student may also rate a course that they are subscribed to by clicking the "rate course" button and then inputting their rating on the rating bar.
+
+
 ## Teacher View
 
 ![Quiz Lecturer View](https://user-images.githubusercontent.com/69871842/172133875-bf7014c4-6de9-4f62-9954-9e57f5a16e09.png)
