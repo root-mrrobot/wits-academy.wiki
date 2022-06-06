@@ -234,7 +234,7 @@ The user now selects a course from the list that they wish to view.
 The system validates the clicked course and the user is then redirected to the correct page.
 The user is now on the course overview page and is able to click a button and further view the course contents
 If the course contents button is clicked the user is take to another activity with relevant content.
-There are 2 other buttons, a unsubscribe button and a rate button. Both of these do not have functionality at the current  moment.
+There is another button, a rate button. This button will invoke a pop-up and allow the user to rate the course.
 
 **Exceptions:**
 
@@ -246,21 +246,57 @@ User is not subscribed to any courses
 
 **Use Case Diagram:**
 
-![CourseOverviewStudentView drawio](https://user-images.githubusercontent.com/93796656/169763110-415b8a9f-555e-42ea-a706-bf81042e2520.png)
+![CourseOverviewStudentView drawio](https://user-images.githubusercontent.com/93796656/172142404-6211e46b-90e3-4eec-994c-be4eec86c566.png)
 
 
 ***
 
-|Use Case Name   |Course Topics (of Subscribed to Courses)(Student View)|
+|Use Case Name   |Rate Course Pop-Up (of Subscribed to Courses)(Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view Student Subscriptions Page <br /> -User User desires to rate a specific course that they are subscribed to|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to a least one course|
+|Postconditions  |-The user's will have access to the course it is subscribed to <br /> -The user will be able to rate the course that they have selected|
+
+**Brief Description**
+
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user clicks upon desired course and, once system validates, the user is then taken to a course over page with a summary of information and a button allowing the student to rate this course. This button invoke a pop-up with a rating bar allowing the user to rathe the course
+The user selects a rating on the rating bar and rates the course. Or the student cancels the rating.
+
+**Basic Flow**
+
+User is on subscriptions Page.
+The user now selects a course from the list that they wish to view.
+The system validates the clicked course and the user is then redirected to the correct page.
+The user is now on the course overview page.
+The user selects the rate course button. Once validated, a pop-up is invoked and displayed and allows the user to rate the course.
+The user now rates the course
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+**Use Case Diagram:**
+
+![RatingCoursePopUp drawio](https://user-images.githubusercontent.com/93796656/172143658-7b3fa3db-07b7-454a-b9c1-f01bd43b1a28.png)
+
+
+***
+
+|Use Case Name   |Course Topics and Notifications (of Subscribed to Courses)(Student View)|
 |----------------|----------|
 |Initiating Actor|User|
 |Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires view a specific course that they are subscribed to as well as its contents|
 |Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to at least one course <br /> -There must be course content available for selected course|
-|Postconditions  |-The user's will have access to course topics and resources <br /> -The user will be able to use the platforms services in student view on his/hers subscribed to courses <br /> -The user will be able to download resources|
+|Postconditions  |-The user's will have access to course notifications, topics and resources <br /> -The user will be able to use the platforms services in student view on his/hers subscribed to courses <br /> -The user will be able to download resources|
 
 **Brief Description**
 
-The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and has selected the option to further view the courses contents. Upon this decision the user is then taken to the course topics fragment. This displays all topics available to the user and when a topic is clicked it takes you to the resources fro a specific topic.
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and has selected the option to further view the courses contents. Upon this decision the user is then taken to the course topics fragment. This displays all topics available to the user and when a topic is clicked it takes you to the resources for a specific topic.
 
 **Basic Flow**
 
@@ -282,7 +318,7 @@ The teacher has not yet set any course topics as yet
 
 **Use Case Diagram:**
 
-![SubbedCourseTopics drawio](https://user-images.githubusercontent.com/93796656/169765456-5e7460b0-bbae-4896-9791-2f777e4125b8.png)
+![SubbedCourseTopicsAndNotifications drawio](https://user-images.githubusercontent.com/93796656/172145217-6bfb4021-ba63-43cb-ba6a-1881317f42af.png)
 
 
 ***
