@@ -10,7 +10,9 @@ Once a user clicks on either teacher or student view, they will be redirected to
 
 ## Student View
 
+![Quiz Lecturer View](https://user-images.githubusercontent.com/69871842/172133875-bf7014c4-6de9-4f62-9954-9e57f5a16e09.png)
 
+Once a course has been created and the lecturer has created topics for a specific course, the lecturer may add a quiz under each topic. The lecturer will choose to create a quiz, and will then have to input the quiz's name, a question, 4 possible answers, and the letter of the correct option. Then by clicking the "Add Question" button the questions and answers are stored in the database. The lecturer may add as many question as they would like. Once the lecturer is done add all the questions, they should click the done button to show that they are done creating the quiz.
 
 ## Teacher View
 
