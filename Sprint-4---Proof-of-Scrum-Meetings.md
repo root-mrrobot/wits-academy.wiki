@@ -2,23 +2,23 @@ Daily Scrum Meetings were done via discord. All text below are from said platfor
 
 **mzaidally — 05/24/2022**
 
-Split up responsibilities for those to complete
+Split up responsibilities for those to complete for sprint 4
 
 **Zainab Manack — 05/24/2022**
 
-Fixed navigation bar error
+Had errors with profile picture upload during presentation. Atempted to understand and fix those errors.
 
 **Ibrahim — 05/24/2022**
 
-Worked on displaying course with image. Did not come right
+Watched videos on quiz creation
 
 **Yusuf_ — 05/24/2022**
 
-Worked on topic creation
+Watched videos on quiz and notification Creation
 
 **Mikhail — 05/24/2022**
 
-Worked with now ignorer to create topics
+Worked on documentation with Fatima
 
 **anastakolia — 05/24/2022**
 
@@ -34,31 +34,31 @@ Worked on test cases that failed last sprint
 
 **Fatima — 05/24/2022**
 
-Reconciled meeting minutes for sprint planning
+Reconciled meeting minutes for sprint planning and worked on documentation with Skilled
 
 **Yusuf_ — 05/25/2022**
 
-Worked on account profile picture
+Worked on account profile picture due to errors
 
 **Ibrahim — 05/25/2022**
 
-Created a new activity which is blank for now but functionality will be added soon
+Created a new activity and worked on front end for quiz creation
 
 **Zainab Manack — 05/25/2022**
 
-Team-viewer call with Fatima to work on ratings (backlog)
+Team-viewer call with Fatima fix errors within my GitHub forked repository
 
 **Aaqib — 05/25/2022**
 
-Carries on with test cases
+Carried on with test cases
 
 **Mikhail — 05/25/2022**
 
-Tried to figure out loading videos
+Worked on ML and CGV plan on starting with ratings soon
 
 **Aashna — 05/25/2022**
 
-Created user acceptance test to be used
+Created user acceptance test to be used as TDD for documentation
 
 **mzaidally — 05/25/2022**
 
@@ -66,7 +66,7 @@ Studied for upcoming tests, Plan on continuing with SD tomorrow
 
 **Fatima — 05/25/2022**
 
-Collaborated with Zainab to work on some backlog items
+Collaborated with Zainab to on the overall flow of the application
 
 **Yusuf_ — 05/26/2022**
 
@@ -74,15 +74,15 @@ Encountered an issue in my build. Reverted back and started again
 
 **Ibrahim — 05/26/2022**
 
-Set up a random variable to be used for ratings until students can actually rate a course.
+Wrote to the database and encountered an endless loop. Deleted all incorrect code and database entries
 
 **Zainab Manack — 05/26/2022**
 
-Found textures to use for front end. Found out how to change a spinners appearance 
+Found out how to change a spinners and a buttons appearance 
 
 **Aaqib — 05/26/2022**
 
-Tried to figure out CodeCoverage with fragments. Failed at doing so and proceeded to watch YouTube videos on it.
+Tried to figure out espresso test errors when making pull requests
 
 **Mikhail — 05/26/2022**
 
@@ -98,15 +98,15 @@ Collaborated with Mikhail on Firebase.
 
 **Fatima — 05/26/2022**
 
-Worked on adding images to list view using a custom adapter
+Added ratings functionality. Students can rate now. Retrieval still needs to be done and displayed.
 
 **Yusuf_ — 05/27/2022**
 
-Worked on understanding links between tables to understand how to approach new requirements
+Worked on understanding links between tables to understand how to approach new notification requirement
 
 **Mikhail — 05/27/2022**
 
-Worked on UI designs. Plan on getting feedback from the rest of the group.
+Created a new table to retrieved subscribers email
 
 **Zainab Manack — 05/27/2022**
 
@@ -118,55 +118,47 @@ Broke down user stories into tasks
 
 **Aaqib — 05/27/2022**
 
-Worked on GitHub CodeCov to view gaps in test cases
+Worked on GitHub CodeCov to view gaps in test cases as new code has been committed.
 
 **Fatima - 05/27/2022**
 
-Retrieval of topics and moving to a new activity upon click
+Created new dashboard activity with buttons to various other activities
 
 **mzaidally - 05/27/2022**
 
-Worked on topic upload for courses
+Worked on retrieving course ratings but encountered multiple errors
 
 **Ibrahim - 05/27/2022**
 
-Created project rough outline to get a better understanding before starting 
-
-**anastakolia — 05/27/2022**
-
-Worked on understanding what is required of us before starting.
+Created project rough outline to get a better understanding helping with rating retrieval
 
 **Yusuf_ — 05/28/2022**
 
-Watched vidoes about databases and video urls
+Watched vidoes quiz validation to get a grade
 
 **mzaidally — 05/28/2022**
 
-Creating new tables for video uploads
+Creating new table for rating retrieval as the prior table was not linked properly
 
 **Yusuf_ — 05/28/2022**
 
-Watched YouTube videos on uploading resources to firebase via android 
+Watched YouTube videos on using grade implemetation to send out email notifications
 
 **Zainab Manack — 05/28/2022**
 
-Watched tutorial on retrieved and downloading using firebase
+Worked on front end to make a cohesive application
 
 **Aaqib — 05/28/2022**
 
 Fixed test cases from previous sprint as more functionality has been added
 
-**anastakolia — 05/28/2022**
-
-Offered help to Aaqib
-
 **Zainab Manack — 05/28/2022**
 
-Created an error by mistake and broke database. Working on fixing it
+Created an error by mistake and application. Undid my changed and implemented again without error.
 
 **Yusuf_ — 05/28/2022**
 
-Continued working on database as it broke from previous project build
+Continued working on rating retrieval
 
 **Aashna — 05/28/2022**
 
@@ -174,31 +166,15 @@ Worked on test cases and taiga
 
 **Aaqib — 05/28/2022**
 
-Merged pull requests and made test cases for new code 
-
-**Yusuf_ — 05/28/2022**
-
-Continued working on pdf upload in teacher view
-
-**Zainab Manack — 03/28/2022**
-
-Joined a collaborate group meeting to review at needs to be done
-
-**mzaidally — 05/28/2022**
-
-Worked on Class diagram to understand database better
-
-**Aaqib — 05/28/2022**
-
-Fixed Errors within test cases
+Merged pull requests
 
 **mzaidally — 05/29/2022**
 
-Made a merge pull request will finalise code to upload 4 topics
+Made a merge pull request with front end for notification upload
 
 **Yusuf_ — 05/29/2022**
 
-Got PDF upload working entirely
+Got ratings table up and running as prior table was not made correctly
 
 **Aaqib — 05/29/2022**
 
@@ -206,23 +182,23 @@ Fixed build errors due to test cases
 
 **anastakolia — 05/29/2022**
 
-Did research on firebase and storage vs realtime database for videos
+Did research on firebase and storage vs realtime database
 
 **Fatima — 05/30/2022**
 
-Continued with documentation. Made list view of all topics.
+Finalised sending email notifications. Plan on displaying them in app in the future
 
 **Yusuf_ — 05/30/2022**
 
-Finally finished back end of teach view. Only nee dot finis up polish.
+Finally finished back end of teacher view. Only need to finish up polish.
 
 **anastakolia — 05/30/2022**
 
-Helped zainub by doing research on retrieving and downloading videos
+Did not complete any tasks today
 
 **Zainab Manack — 05/30/2022**
 
-Tries to download videos
+Watched videos on how to make front end better
 
 **Aaqib — 05/30/2022**
 
@@ -230,19 +206,15 @@ Created more test cases
 
 **Fatima — 05/30/2022**
 
-Worked on documentation doc created a custom adapter
+Worked on documentation doc created a custom adapter for notifications
 
 **Zainab Manack — 05/31/2022**
 
-Worked on images in list view.
+Teamviewer to complete rating retrieval with Ibrahim
 
 **Yusuf_ — 05/31/2022**
 
 Did some CGV studying and assignment. Will continue with SD tomorrow
-
-**anastakolia — 05/31/2022**
-
-Helped with test cases
 
 **Aaqib — 05/31/2022**
 
@@ -250,27 +222,27 @@ Worked on test cases
 
 **Yusuf_ — 05/31/2022**
 
-Created some course for presentation
+Created some courses for presentation
 
 **Zainab Manack — 05/31/2022**
 
-Worked with Ibrahim to retrieve course resources
+Worked with Ibrahim to retrieve ratings
 
 **mzaidally — 05/31/2022**
 
-Studied for CGV and helped others with tasks
+Studied for CGV and helped others with tasks such as notifications
 
 **Aaqib — 05/31/2022**
 
-Did som test cases and made all requests
+Did some test cases and merged all requests
 
 **mzaidally — 06/01/2022**
 
-Not coming wright with displaying resources on teacher side.
+Not coming right with displaying notifications on student side side.
 
 **Yusuf_ — 06/01/2022**
 
-Stressfully pushing till the sprint end. Working on profile picture set up
+Stressfully pushing till the sprint ends. Working on custom adapter for notifications
 
 **Aaqib — 06/01/2022**
 
@@ -286,7 +258,7 @@ Made a pull request with some code polish
 
 **Yusuf_ — 06/01/2022**
 
-Helped upload profile picture
+Helped retrieve ratings
 
 **anastakolia — 06/01/2022**
 
@@ -302,27 +274,27 @@ Merged pull requests
 
 **Fatima — 06/01/2022**
 
-Polished Teacher UI, Made resources visible
+Wrote notifications to database and retrieved notifications in both student and teacher view
 
 **mzaidally — 06/02/2022**
 
-Split up responsibilities for those to complete
+Delegated what's still needs to be done before the sprint marking
 
 **Zainab Manack — 06/02/2022**
 
-Fixed navigation bar error
+Fixed navigation bar error that was created due to switching of activities
 
 **Ibrahim — 06/02/2022**
 
-Worked on displaying course with image. Did not come right
+Finalised retrieval of ratings. Will add to student homepage and pop-up soon.
 
 **Yusuf_ — 06/02/2022**
 
-Worked on topic creation
+Worked on disabling rating bar
 
 **Mikhail — 06/02/2022**
 
-Worked with now ignorer to create topics
+Worked with Joe to disable rating bar if already rated
 
 **anastakolia — 06/02/2022**
 
@@ -330,115 +302,79 @@ Downloaded latest version from version control
 
 **Aashna — 06/02/2022**
 
-Assigned tasks in taiga to group members
+Edited taiga tasks on behalf of everyone
 
 **Aaqib — 06/02/2022**
 
-Worked on test cases that failed last sprint
+Worked on some final test cases
 
 **Fatima — 06/02/2022**
 
-Reconciled meeting minutes for sprint planning
+Worked on documentation diagrams
 
 **Yusuf_ — 06/03/2022**
 
-Worked on account profile picture
+Worked on polishing code
 
 **Ibrahim — 06/03/2022**
 
-Created a new activity which is blank for now but functionality will be added soon
+Created a pull request for my finalised code
 
 **Zainab Manack — 06/03/2022**
 
-Team-viewer call with Fatima to work on ratings (backlog)
+Worked on front end for Ibrahim's las merge
 
 **Aaqib — 06/03/2022**
 
-Carries on with test cases
+Carried on with final test cases and finalised taiga
 
 **Mikhail — 06/03/2022**
 
-Tried to figure out loading videos
+Made pull request with polished code
 
 **Aashna — 06/03/2022**
 
-Created user acceptance test to be used
+Created sequence diagrams for documentation 
 
 **mzaidally — 06/03/2022**
 
-Studied for upcoming tests, Plan on continuing with SD tomorrow
+Made. meeting plan fro sprint review. Ensured everything was on track
 
 **Fatima — 06/03/2022**
 
-Collaborated with Zainab to work on some backlog items
-
-**Yusuf_ — 06/03/2022**
-
-Encountered an issue in my build. Reverted back and started again
-
-**Ibrahim — 06/03/2022**
-
-Set up a random variable to be used for ratings until students can actually rate a course.
-
-**Zainab Manack — 06/03/2022**
-
-Found textures to use for front end. Found out how to change a spinners appearance 
-
-**Aaqib — 06/03/2022**
-
-Tried to figure out CodeCoverage with fragments. Failed at doing so and proceeded to watch YouTube videos on it.
-
-**Mikhail — 06/03/2022**
-
-Changed some front end in the previous sprint to allow for better use this sprint
-
-**Aashna — 06/03/2022**
-
-Added users to taiga. Worked on describing user stories
-
-**mzaidally — 06/03/2022**
-
-Collaborated with Mikhail on Firebase.
-
-**Fatima — 06/03/2022**
-
-Worked on adding images to list view using a custom adapter
+Merged finalised notification code to repository
 
 **Yusuf_ — 06/04/2022**
 
-Worked on understanding links between tables to understand how to approach new requirements
+Encountered an issue in my build. Aaqib helped resolve error and pull request was merged
 
-**Mikhail — 06/04/2022**
+**Ibrahim — 06/04/2022**
 
-Worked on UI designs. Plan on getting feedback from the rest of the group.
+Had a call with Zainab to resolve  some of her issues with github
 
 **Zainab Manack — 06/04/2022**
 
-Created new project from version control as I made an incorrect commit
-
-**Aashna — 06/04/2022**
-
-Broke down user stories into tasks
+Finished all front end and made a pull request
 
 **Aaqib — 06/04/2022**
 
-Worked on GitHub CodeCov to view gaps in test cases
+Added all final test cases as all code was added
 
-**mzaidally - 06/04/2022**
+**Mikhail — 06/04/2022**
 
-Worked on topic upload for courses
+Changed some front end and made a merge
 
-**Ibrahim - 06/04/2022**
+**Aashna — 06/04/2022**
 
-Created project rough outline to get a better understanding before starting 
+Moved all user tasks to finished
 
-**anastakolia — 06/04/2022**
+**mzaidally — 06/04/2022**
 
-Worked on understanding what is required of us before starting.
+Made meeting minutes for retrospective and refinement
 
 **Fatima — 06/04/2022**
 
-Polished Teacher UI, Made resources visible
+Added all documentation to GitHub wiki
 
 [Sprint 4 - Planning.pdf](https://github.com/root-mrrobot/SD-Project/files/8842618/Sprint.4.-.Planning.pdf)
 
