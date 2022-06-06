@@ -10,7 +10,7 @@ Once a user clicks on either teacher or student view, they will be redirected to
 
 ## Student View
 
-![Quiz Student View](https://user-images.githubusercontent.com/69871842/172137476-f1425521-b627-4ba3-8ffe-1f8b37cf9b55.png)
+![Quiz Student View](https://user-images.githubusercontent.com/69871842/172138226-f516909f-71aa-495d-86bd-b28d3dfd6c12.png)
 
 Once a student has subscribed to a course the student has access to the course content. If there is a quiz under a topic, the student may access and answer said quiz. By clicking the start quiz button the student may begin answering the quiz. Each question and their respective answers are displayed, the student may choose one answer out of 4. When the student is done with the quiz, a grade is displayed.
 
