@@ -4,4 +4,10 @@ A "ProfilePicture" table has been added to link a users profile and an image of 
 A new table "Topics" has been created, identifiable by the topicID as well as the topicName. This table is linked to the courses table, specifically the courses name. All topics belong to specific courses thus this is what separates them. 
 Two additional tables are used for course resources. These tables are "myVideos" and "pdfUpload". Both of these courses link to a topics name in the topics table and a courses name in the courses table. This is to help identify which resource belongs to which course and furthermore which topic within the course. 
 
-![Class Diagram drawio](https://user-images.githubusercontent.com/93796656/169718878-d5ad5604-8cb4-4232-9ae0-fc3118e68c99.png)
+For the current sprint (sprint 4), 4 new tables have been added. 
+Firstly for ratings, a table ("Ratings") was created so that every subscriber can rate the courses that they are subscribed too. The courses name was used as the key to make for easier retrieval when displaying the courses overall rating.
+For the notification functionality, 2 tables, "Subscribers" and "Notifications", were created. "Subscribers" allows us to retrieve all the emails of those subscribed to the course and this allows us to send out email notifications. The "Notifications" table was created to store the sent out notification so that it can be retrieved and displayed in the app as well as sent out as an email push notification.
+In-order to create the quiz functionality a "Quizzes" table was created. This table stores the quizzes name as well as all the questions, options and the correct answers. It also links it to the course table showing us which quizzes belong to which course.
+
+![Class Diagram drawio](https://user-images.githubusercontent.com/93796656/172119344-b0561551-13b8-41fa-afce-c5bb71cff8af.png)
+
