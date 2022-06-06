@@ -1,4 +1,4 @@
-The following state diagram ives a dynamic view of our objects
+The following state diagram is a dynamic view of our objects
 We can see how each state is defined and the transitions between these states
 
 
