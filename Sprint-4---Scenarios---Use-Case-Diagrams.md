@@ -303,7 +303,7 @@ The user has chosen to view a specific course from the subscriptions (visible in
 User is on course overview page.
 The user now selects the button to view the course content.
 The system validates the clicked button and the user is then redirected to the correct page.
-The user is now on the course topics page and is able to click a topic and further view the topics resources.
+The user is now on the course topics and notifications page and is able to click a topic and further view the topics resources.
 If the a topic is clicked a new activity will be generate to display the course resources.
 
 **Exceptions:**
@@ -314,11 +314,45 @@ User is in teacher view
 
 User is not subscribed to any courses
 
-The teacher has not yet set any course topics as yet
+The teacher has not yet set any course topics nor notifications as yet.
 
 **Use Case Diagram:**
 
 ![SubbedCourseTopicsAndNotifications drawio](https://user-images.githubusercontent.com/93796656/172145217-6bfb4021-ba63-43cb-ba6a-1881317f42af.png)
+
+***
+
+|Use Case Name   |Topic Dashboard (of Subscribed to Courses)(Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires view a specific course that they are subscribed to as well as its topics and then its resources and its quizzes|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to at least one course <br /> -There must be course content available for selected course|
+|Postconditions  |-The user's will have access to resources <br /> -The user will be able to use the platforms services in student view on his/hers subscribed to courses resources <br /> -The user will be able to download resources <br /> -The user will be able to take a quiz|
+
+**Brief Description**
+
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and and has selected the option to further view the courses contents. Once on the topics page the user selects a specific topic and is then redirected to the course resources page, if validation is successful. Here, all resources specific to the topic and course are displayed. This displays all PDF and Video resources in list view. When a single resource id clicked, it is then dowloaded upon the users device.
+
+**Basic Flow**
+
+User is on course topics page.
+The user now selects a specific topic from the list which is then validation.
+If validation is successful, the user is then redirected to the correct page.
+The user is now on the topic dashboard page and is able to on a button and be redirected to a corresponding page.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+The teacher has not created any topics for the selected course.
+
+**Use Case Diagram:**
+
+![CourseResourcesStudentView drawio](https://user-images.githubusercontent.com/93796656/169765587-13f9e3cc-a916-4910-b52c-75531a4e4eb3.png)
 
 
 ***
@@ -332,12 +366,13 @@ The teacher has not yet set any course topics as yet
 
 **Brief Description**
 
-The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and and has selected the option to further view the courses contents. Once on the topics page the user selects a specific topic and is then redirected to the course resources page, if validation is successful. Here, all resources specific to the topic and course are displayed. This displays all PDF and Video resources in list view. When a single resource id clicked, it is then dowloaded upon the users device.
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and and has selected the option to further view the courses contents. Once on the topics page the user selects a specific topic and is then redirected to the topic dashboard. The user has then selected the resources button. Once validated, all resources specific to the topic and course are displayed in the resources page where the user has been directed. This displays all PDF and Video resources in list view. When a single resource id clicked, it is then dowloaded upon the users device.
 
 **Basic Flow**
 
 User is on course topics page.
 The user now selects a specific topic from the list which is then validation.
+The user selects the resource button from the topic dashboard.
 If validation is successful, the user is then redirected to the correct page.
 The user is now on the course resources page and is able to click a resource (PDF or Video) and the resource is downloaded to their device.
 
@@ -353,7 +388,118 @@ The teacher has not yet set any resources for selected course topic.
 
 **Use Case Diagram:**
 
-![CourseResourcesStudentView drawio](https://user-images.githubusercontent.com/93796656/169765587-13f9e3cc-a916-4910-b52c-75531a4e4eb3.png)
+![CourseResourcesStudentView drawio](https://user-images.githubusercontent.com/93796656/172149343-98eaa121-9445-483a-a40c-da9da46df4df.png)
+
+
+***
+
+|Use Case Name   |Course Quizzes (of Subscribed to Courses)(Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires view a specific course that they are subscribed to as well as its topics and then its resources|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to at least one course <br /> -There must be course content available for selected course|
+|Postconditions  |-The user's will have access to resources <br /> -The user will be able to use the platforms services in student view on his/hers subscribed to courses resources <br /> -The user will be able to download resources|
+
+**Brief Description**
+
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and and has selected the option to further view the courses contents. Once on the topics page the user selects a specific topic and is then redirected to the topic dashboard. The user has then selected the quizzes button. Once validated, all quizzes specific to the topic and course are displayed in the quizzes page where the user has been directed. When a Quiz is clicked the user is then directed to the quiz start page. 
+
+**Basic Flow**
+
+User is on course topics page.
+The user now selects a specific topic from the list which is then validation.
+The user selects the quizzes button from the topic dashboard.
+If validation is successful, the user is then redirected to the correct page.
+The user is now on the course quizzes page and is able to click a quiz and is then directed to the corresponding quiz start page.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+The teacher has not yet set any quizzes for selected course topic.
+
+**Use Case Diagram:**
+
+![SubbedCourseQuizzes drawio](https://user-images.githubusercontent.com/93796656/172149149-f975ed46-9f90-4a6f-97ca-6d2d9d4b057e.png)
+
+
+***
+
+|Use Case Name   |Quiz Start Page (of Subscribed to Courses)(Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to view attempt a quiz specific to a course and a selected topic|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to at least one course <br /> -There must be course content available for selected course|
+|Postconditions  |-The user's will have access to resources <br /> -The user will be able to use the platforms services in student view on his/hers subscribed to courses resources <br /> -The user will be attempted a quiz|
+
+**Brief Description**
+
+The user has chosen to view a specific course from the subscriptions (visible in the student subscriptions fragment). The user has passed the course overview page and and has selected the option to further view the courses contents. Once on the topics page the user selects a specific topic and is then redirected to the topic dashboard. The user has then selected the quizzes button. Once validated, all quizzes specific to the topic and course are displayed in the quizzes page where the user has been directed. When a Quiz is clicked the user is then directed to the quiz start page. The Start Quiz button is then clicked and the user is taken to the Quiz Page where they can attempt the quiz.
+
+**Basic Flow**
+
+User is on course topics page.
+The user now selects a specific topic from the list which is then validation.
+The user selects the quizzes button from the topic dashboard.
+If validation is successful, the user is then redirected to the correct page.
+The user is now on the course quizzes page and is able to click a quiz and is then directed to the corresponding quiz start page.
+The Quiz start page is the rendered. From here the user can start the Quiz
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+The teacher has not yet set any quizzes for selected course topic.
+
+**Use Case Diagram:**
+
+![QuizStartPage drawio](https://user-images.githubusercontent.com/93796656/172150101-e61b3d26-6ba0-461d-aef6-a2cfff36e610.png)
+
+
+***
+
+|Use Case Name   |Quiz Page (of Subscribed to Courses)(Student View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a student and have access to services available to students <br /> -User desires to attempt a quiz specific to a course and a selected topic|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in student view <br /> -The user must be subscribed to at least one course <br /> -There must be course content available for selected course|
+|Postconditions  |-The user's will have access to resources <br /> -The user will be able to use the platforms services in student view on his/hers subscribed to courses resources <br /> -The user will be able attempting a quiz and view his/her grade|
+
+**Brief Description**
+
+The user has selected the quizzes button within the topic dashboard. Once validated, all quizzes specific to the topic and course are displayed in the quizzes page where the user has been directed. When a Quiz is clicked the user is then directed to the quiz start page. The Start Quiz button is then clicked and the user is taken to the Quiz Page where they can attempt the quiz. Here the user will proceed through the quiz an answer the multiple choice questions to the best of their ability. Once the quiz id complete, an acitvity will be displayed with the grade the user has acquired.
+
+**Basic Flow**
+
+User is on course topics page.
+The user now selects a specific topic from the list which is then validation.
+The user selects the quizzes button from the topic dashboard.
+If validation is successful, the user is then redirected to the correct page.
+The user is now on the course quizzes page and is able to click a quiz and is then directed to the corresponding quiz start page.
+The Quiz start page is the rendered. From here the user can start the Quiz.
+Here the user will select answers for specific questions and go to the next question. One finished the user will click "Finish Quiz" and the quiz will end and a grade achieved will be displayed.
+
+**Exceptions:**
+
+The system is offline
+
+User is in teacher view
+
+User is not subscribed to any courses
+
+The teacher has not yet set any quizzes for selected course topic.
+
+**Use Case Diagram:**
+
+![QuizPage drawio](https://user-images.githubusercontent.com/93796656/172151955-258dc0b0-ae99-4f43-b3a5-f490be9fc4f5.png)
 
 
 ***
@@ -519,16 +665,16 @@ User has no created courses
 
 ***
 
-|Use Case Name   |Course Topics (of Teacher Created Courses)(Teacher View)|
+|Use Case Name   |Course Topics and Notification (of Teacher Created Courses)(Teacher View)|
 |----------------|----------|
 |Initiating Actor|User|
 |Triggering Event|-User desires to act as a teacher and have access to services available to teachers <br /> -User desires view a specific course that have created to as well as its contents|
 |Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in teacher view <br /> -The user must have created at least one course|
-|Postconditions  |-The user's will be able to create view new course topics <br /> -The user will be able to use the platforms services in teacher view on his/hers created courses <br /> -The user will be able to upload and download resources|
+|Postconditions  |-The user's will be able to create view new course topics <br /> -The user will be able to use the platforms services in teacher view on his/hers created courses <br /> -The user will be able to create topics and notifications <br /> -The user will be able to upload and download resources|
 
 **Brief Description**
 
-The user has chosen to view a specific course from the courses (visible in the teacher courses fragment). The user has passed the course overview page and has selected the option to further view the courses contents. Upon this decision the user is then taken to the course topics fragment. A user is able to create new topics within thaw activity. This also displays all topics already available to the user and when a topic is clicked it takes you to the resources for a specific topic.
+The user has chosen to view a specific course from the courses (visible in the teacher courses fragment). The user has passed the course overview page and has selected the option to further view the courses contents. Upon this decision the user is then taken to the course topics fragment. A user is able to create new topics and notifications within this activity. This also displays all topics and notifications already available to the user and when a topic is clicked it takes you to the resources for a specific topic.
 
 **Basic Flow**
 
@@ -550,7 +696,7 @@ User has not created any courses as yet
 
 **Use Case Diagram:**
 
-![CourseTopics drawio](https://user-images.githubusercontent.com/93796656/169797371-49fe71cb-9eb5-4f38-8a28-894667d8db61.png)
+![CourseTopicsAndNotifications drawio](https://user-images.githubusercontent.com/93796656/172152873-53da052e-f3bd-40e7-8243-e1d04892f2de.png)
 
 
 ***
@@ -586,7 +732,7 @@ User has not created any topics for selected resource
 
 **Use Case Diagram:**
 
-![CourseResourcesTeacherView drawio](https://user-images.githubusercontent.com/93796656/169798920-8b0a5eb3-c8d4-4b79-a9c4-db6eebf41795.png)
+![CourseResourcesTeacherView drawio](https://user-images.githubusercontent.com/93796656/172153612-6fb3ed1d-afa7-4fc8-b750-5e3adcec9db4.png)
 
 
 ***
@@ -657,6 +803,41 @@ The user has not created any topics for the selected courses
 **Use Case Diagram:**
 
 ![UploadPDF drawio](https://user-images.githubusercontent.com/93796656/169800594-a6c8eadd-440a-4ee3-8188-de6b7668b18d.png)
+
+
+***
+
+|Use Case Name   |Create Quiz (of Teacher Created Courses)(Teacher View)|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|-User desires to act as a teacher and have access to services available to teachers <br /> -User desires to create a quiz specific to a course topic|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in <br /> -The user must be in teacher view <br /> -The user must have created at least one course <br /> -The use must have created at least once topic for the course|
+|Postconditions  |-The user's will be able to create a quiz <br /> -The user will be able to use the platforms services in teacher view to create quizzes|
+
+**Brief Description**
+
+The user has chosen to view a specific course from they created course (visible in the teacher courses fragment). The user has passed the course overview page and and has selected the option to further view the courses contents. Once on the topics page the user selects a specific topic and is then redirected to the course resources page. The user has then selected the button to create a quiz. Here, a user is able to create multiple quizzes with multiple questions for the specific previously selected course topic. There is an add button which adds the question and a create quiz button which created the entire quiz and stops the entry of new questions.
+
+**Basic Flow**
+
+User is on course resource page.
+The user now selects the "Create Quiz" button which is then validation.
+If validation is successful, the user is then redirected to the correct page.
+The user is now on the create quiz page and is able to create a quiz and add it to the course topic, available for attempting by the subscribed students.
+
+**Exceptions:**
+
+The system is offline
+
+User is in student view
+
+User is has not created any courses
+
+The user has not created any topics for the selected courses
+
+**Use Case Diagram:**
+
+![CreateQuiz drawio](https://user-images.githubusercontent.com/93796656/172154871-0087dcf2-6801-46fb-97eb-884aa0cbab99.png)
 
 
 ***
